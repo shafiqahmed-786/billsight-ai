@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img15_classic_photo_short_buyer_gstin.jpg",
+    "source_kind": "photo",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Deccan Office Supplies",
+    "gstin": "36BRKPD5512L1ZP",
+    "address": "Plot 9, Ashok Nagar Main Road, Hyderabad, Telangana - 500020"
+  },
+  "buyer": {
+    "name": "Charminar Medicals",
+    "gstin": "36AFUPC4471K1Z",
+    "address": "5-9-22, Abids Road, Hyderabad, Telangana - 500001"
+  },
+  "invoice_number": "DOS/1102/26",
+  "invoice_date": "2026-09-15",
+  "invoice_date_raw": "15/09/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Office Chair Mesh Back",
+      "hsn_code": "9401",
+      "quantity": 2,
+      "unit": "Nos",
+      "rate": 4850.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 9700.0
+    },
+    {
+      "description": "A4 Copier Paper 75 GSM",
+      "hsn_code": "4802",
+      "quantity": 20,
+      "unit": "Ream",
+      "rate": 289.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 5780.0
+    }
+  ],
+  "taxes": {
+    "cgst": 1393.2,
+    "sgst": 1393.2,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 15480.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": -0.4,
+  "grand_total": 18266.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "invalid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

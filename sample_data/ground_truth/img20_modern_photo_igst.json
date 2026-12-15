@@ -1,0 +1,107 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img20_modern_photo_igst.jpg",
+    "source_kind": "photo",
+    "template": "modern",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Sabarmati Steel Works Pvt Ltd",
+    "gstin": "24AAMCS6624R1ZL",
+    "address": "Survey No. 88, Phase II, GIDC Vatva, Ahmedabad, Gujarat - 382445"
+  },
+  "buyer": {
+    "name": "Narmada Foods Pvt Ltd",
+    "gstin": "23AAJCN7782P1ZM",
+    "address": "Plot 17, Sector F, Sanwer Road, Indore, Madhya Pradesh - 452015"
+  },
+  "invoice_number": "SSW/GJ/26-27/112",
+  "invoice_date": "2026-12-04",
+  "invoice_date_raw": "04-Dec-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "MS Angle 50x50x5",
+      "hsn_code": "7216",
+      "quantity": 420,
+      "unit": "Kg",
+      "rate": 62.4,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 26208.0
+    },
+    {
+      "description": "MS Plate 6 mm",
+      "hsn_code": "7208",
+      "quantity": 260,
+      "unit": "Kg",
+      "rate": 68.75,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 17875.0
+    },
+    {
+      "description": "Binding Wire 18 G",
+      "hsn_code": "7217",
+      "quantity": 75,
+      "unit": "Kg",
+      "rate": 84.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6300.0
+    },
+    {
+      "description": "GI Pipe 1 inch",
+      "hsn_code": "7306",
+      "quantity": 120,
+      "unit": "Mtr",
+      "rate": 212.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 25440.0
+    },
+    {
+      "description": "MS Channel 100x50",
+      "hsn_code": "7216",
+      "quantity": 310,
+      "unit": "Kg",
+      "rate": 64.1,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 19871.0
+    },
+    {
+      "description": "TMT Bar 12 mm Fe500",
+      "hsn_code": "7214",
+      "quantity": 1.2,
+      "unit": "MT",
+      "rate": 54500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 65400.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 28996.92,
+    "cess": 0.0,
+    "total_tax": 28996.92
+  },
+  "subtotal": 161094.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 190090.92,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

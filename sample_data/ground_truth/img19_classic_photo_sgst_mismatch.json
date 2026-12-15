@@ -1,0 +1,69 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img19_classic_photo_sgst_mismatch.jpeg",
+    "source_kind": "photo",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Marudhar Handicrafts",
+    "gstin": "08CXLPM3307N1Z0",
+    "address": "Near Sardar Market, Girdikot, Jodhpur, Rajasthan - 342001"
+  },
+  "buyer": {
+    "name": "Thar Desert Resorts",
+    "gstin": "08AAKFT5521G1Z3",
+    "address": "Sam Sand Dunes Road, Jaisalmer, Rajasthan - 345001"
+  },
+  "invoice_number": "MH/1203",
+  "invoice_date": "2026-10-26",
+  "invoice_date_raw": "26/10/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Camel Leather Mojari",
+      "hsn_code": "6403",
+      "quantity": 8,
+      "unit": "Pair",
+      "rate": 1150.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 9200.0
+    },
+    {
+      "description": "Brass Diya Set",
+      "hsn_code": "7418",
+      "quantity": 5,
+      "unit": "Set",
+      "rate": 840.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 4200.0
+    }
+  ],
+  "taxes": {
+    "cgst": 335.0,
+    "sgst": 350.0,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 13400.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 14085.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "cgst_equals_sgst"
+    ],
+    "error_description": "Deliberate error: sgst off by 15"
+  }
+}

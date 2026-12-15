@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img17_compact_photo_b2c.png",
+    "source_kind": "photo",
+    "template": "compact",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Malabar Coir Products",
+    "gstin": "32AAPFM4410D1ZQ",
+    "address": "Coir Board Road, Kalavoor, Alappuzha, Kerala - 688522"
+  },
+  "buyer": {
+    "name": "Arjun Nair",
+    "gstin": null,
+    "address": "TC 15/432, Vazhuthacaud, Thiruvananthapuram, Kerala - 695014"
+  },
+  "invoice_number": "26-27/KL/0061",
+  "invoice_date": "2026-12-07",
+  "invoice_date_raw": "07.12.2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Coir Rope 10 mm (50 m)",
+      "hsn_code": "5607",
+      "quantity": 3,
+      "unit": null,
+      "rate": 690.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 2070.0
+    },
+    {
+      "description": "Coir Door Mat 60x90 cm",
+      "hsn_code": "5702",
+      "quantity": 2,
+      "unit": null,
+      "rate": 425.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 850.0
+    }
+  ],
+  "taxes": {
+    "cgst": 73.0,
+    "sgst": 73.0,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 146.0
+  },
+  "subtotal": 2920.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 3066.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "missing",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

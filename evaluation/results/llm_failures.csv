@@ -1,0 +1,34 @@
+document,source_kind,field,expected,predicted,ocr_confidence
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_1.unit,,Nos,
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_2.unit,,Nos,
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_3.unit,,Nos,
+heldout03_boxed_photo.jpg,photo,seller_name,Malabar Coir Products,MALABAR COIR PRODUCT.,87.9
+heldout03_boxed_photo.jpg,photo,total_tax,,419.5,87.9
+heldout03_boxed_photo.jpg,photo,line_1,Coir Door Mat 60x90 cm,,87.9
+heldout03_boxed_photo.jpg,photo,line_2.hsn_code,5607,,87.9
+heldout03_boxed_photo.jpg,photo,line_2.unit,,Ea,87.9
+heldout03_boxed_photo.jpg,photo,line_item_count,2,1,87.9
+heldout04_boxed_photo_wrong_total.png,photo,seller_name,Nilgiri Textile Mills LLP,ILGIRI TEXTILE MILL P,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_1,Cotton Bedsheet Double,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_2,Terry Towel 500 GSM,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_3,Pillow Cover Set,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_item_count,3,0,85.6
+img12_modern_photo_igst.jpg,photo,invoice_date,2026-01-12,,92.4
+img13_compact_photo_wrong_subtotal.png,photo,seller_gstin,33AAJFN2268K1Z2,33AAJFN2268K12Z2,90.8
+img16_modern_photo_wrong_total_tax.jpg,photo,seller_gstin,07AAFCI9035H1ZG,O7AAFCI9035H1ZG,87.0
+img16_modern_photo_wrong_total_tax.jpg,photo,buyer_gstin,07AAECY6604B1ZK,O7AAECY6604B1ZK,87.0
+img16_modern_photo_wrong_total_tax.jpg,photo,line_3.description,HDMI Cable 3 m,HDMI Cable 3m,87.0
+img18_ledger_photo_bad_buyer_checksum.jpg,photo,seller_gstin,05AAHFG8841Q1ZR,OSAAHFG8841Q1ZR,92.4
+img18_ledger_photo_bad_buyer_checksum.jpg,photo,buyer_gstin,09AACCG3318N1ZX,O9AACCG3318N1ZX,92.4
+img18_ledger_photo_bad_buyer_checksum.jpg,photo,line_2.description,Hand Sanitizer 500 ml,Hand Sanitizer 500 mi,92.4
+img19_classic_photo_sgst_mismatch.jpeg,photo,seller_gstin,08CXLPM3307N1Z0,08CXLPM3307N1Z0O,89.5
+img19_classic_photo_sgst_mismatch.jpeg,photo,buyer_gstin,08AAKFT5521G1Z3,O8AAKFT5521G1Z3,89.5
+inv01_classic_digital.pdf,digital_pdf,total_tax,,4010.4,
+inv08_classic_scanned_bad_seller_gstin.pdf,scanned_pdf,buyer_gstin,09AACCG3318N1ZE,O9AACCG3318N1ZE,91.1
+inv08_classic_scanned_bad_seller_gstin.pdf,scanned_pdf,total_tax,,1133.0,91.1
+inv08_classic_scanned_bad_seller_gstin.pdf,scanned_pdf,line_2.unit,Btl,Bt,91.1
+inv09_ledger_scanned_line_error.pdf,scanned_pdf,buyer_gstin,27AAHCV5590E1Z1,27AAHGV5590E1Z1,91.3
+inv09_ledger_scanned_line_error.pdf,scanned_pdf,line_3.description,Binding Wire 18 G,Binding Wire 18 G PANE,91.3
+inv09_ledger_scanned_line_error.pdf,scanned_pdf,line_3.hsn_code,7217,,91.3
+inv10_modern_scanned_missing_hsn.pdf,scanned_pdf,seller_gstin,08CXLPM3307N1Z0,08CXLPM3307N1Z0O,93.0
+inv10_modern_scanned_missing_hsn.pdf,scanned_pdf,buyer_gstin,08AAKFT5521G1Z3,O8AAKFT5521G1Z3,93.0

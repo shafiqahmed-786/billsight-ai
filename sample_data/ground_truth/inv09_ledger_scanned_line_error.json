@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv09_ledger_scanned_line_error.pdf",
+    "source_kind": "scanned_pdf",
+    "template": "ledger",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Sabarmati Steel Works Pvt Ltd",
+    "gstin": "24AAMCS6624R1ZL",
+    "address": "Survey No. 88, Phase II, GIDC Vatva, Ahmedabad, Gujarat - 382445"
+  },
+  "buyer": {
+    "name": "Vrindavan Retail Pvt Ltd",
+    "gstin": "27AAHCV5590E1Z1",
+    "address": "Office 3B, Laxmi Industrial Estate, Andheri West, Mumbai, Maharashtra - 400053"
+  },
+  "invoice_number": "SSW/GJ/26-27/078",
+  "invoice_date": "2026-06-09",
+  "invoice_date_raw": "09-06-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "TMT Bar 12 mm Fe500",
+      "hsn_code": "7214",
+      "quantity": 2.35,
+      "unit": "MT",
+      "rate": 54500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 128075.0
+    },
+    {
+      "description": "MS Angle 50x50x5",
+      "hsn_code": "7216",
+      "quantity": 850,
+      "unit": "Kg",
+      "rate": 62.4,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 53090.0
+    },
+    {
+      "description": "Binding Wire 18 G",
+      "hsn_code": "7217",
+      "quantity": 120,
+      "unit": "Kg",
+      "rate": 84.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 10080.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 34424.1,
+    "cess": 0.0,
+    "total_tax": 34424.1
+  },
+  "subtotal": 191245.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 225669.1,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "line_qty_x_rate"
+    ],
+    "error_description": "Deliberate error: line_amount off by 50"
+  }
+}

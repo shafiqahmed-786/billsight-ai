@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv05_classic_digital_wrong_total.pdf",
+    "source_kind": "digital_pdf",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Deccan Office Supplies",
+    "gstin": "36BRKPD5512L1ZP",
+    "address": "Plot 9, Ashok Nagar Main Road, Hyderabad, Telangana - 500020"
+  },
+  "buyer": {
+    "name": "Charminar Medicals",
+    "gstin": "36AFUPC4471K1Z0",
+    "address": "5-9-22, Abids Road, Hyderabad, Telangana - 500001"
+  },
+  "invoice_number": "DOS/0921/26",
+  "invoice_date": "2026-02-02",
+  "invoice_date_raw": "02/02/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "A4 Copier Paper 75 GSM",
+      "hsn_code": "4802",
+      "quantity": 50,
+      "unit": "Ream",
+      "rate": 289.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 14450.0
+    },
+    {
+      "description": "Ball Pen Blue (Box of 50)",
+      "hsn_code": "9608",
+      "quantity": 10,
+      "unit": "Box",
+      "rate": 240.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 2400.0
+    },
+    {
+      "description": "Stapler Heavy Duty",
+      "hsn_code": "8472",
+      "quantity": 4,
+      "unit": "Nos",
+      "rate": 615.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 2460.0
+    },
+    {
+      "description": "Whiteboard Marker Set",
+      "hsn_code": "9608",
+      "quantity": 12,
+      "unit": "Set",
+      "rate": 180.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 2160.0
+    }
+  ],
+  "taxes": {
+    "cgst": 1932.3,
+    "sgst": 1932.3,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 21470.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.4,
+  "grand_total": 25435.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "grand_total_reconciliation"
+    ],
+    "error_description": "Deliberate error: grand_total off by 100"
+  }
+}

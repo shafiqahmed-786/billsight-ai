@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv10_modern_scanned_missing_hsn.pdf",
+    "source_kind": "scanned_pdf",
+    "template": "modern",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Marudhar Handicrafts",
+    "gstin": "08CXLPM3307N1Z0",
+    "address": "Near Sardar Market, Girdikot, Jodhpur, Rajasthan - 342001"
+  },
+  "buyer": {
+    "name": "Thar Desert Resorts",
+    "gstin": "08AAKFT5521G1Z3",
+    "address": "Sam Sand Dunes Road, Jaisalmer, Rajasthan - 345001"
+  },
+  "invoice_number": "MH/1187",
+  "invoice_date": "2026-10-03",
+  "invoice_date_raw": "Oct 3, 2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Sheesham Wood Side Table",
+      "hsn_code": "9403",
+      "quantity": 4,
+      "unit": "Nos",
+      "rate": 3650.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 14600.0
+    },
+    {
+      "description": "Block Print Cushion Cover",
+      "hsn_code": null,
+      "quantity": 20,
+      "unit": "Pcs",
+      "rate": 290.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 5800.0
+    },
+    {
+      "description": "Brass Diya Set",
+      "hsn_code": "7418",
+      "quantity": 6,
+      "unit": "Set",
+      "rate": 840.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 5040.0
+    }
+  ],
+  "taxes": {
+    "cgst": 636.0,
+    "sgst": 636.0,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 1272.0
+  },
+  "subtotal": 25440.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 26712.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

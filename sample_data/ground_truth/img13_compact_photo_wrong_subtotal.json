@@ -1,0 +1,70 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img13_compact_photo_wrong_subtotal.png",
+    "source_kind": "photo",
+    "template": "compact",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Nilgiri Textile Mills LLP",
+    "gstin": "33AAJFN2268K1Z2",
+    "address": "SF No. 212, Avinashi Road, Coimbatore, Tamil Nadu - 641014"
+  },
+  "buyer": {
+    "name": "Lotus Kitchenware",
+    "gstin": "33AAEFL2091M1Z8",
+    "address": "7, Big Bazaar Street, Tiruppur, Tamil Nadu - 641604"
+  },
+  "invoice_number": "NTM/TN/402",
+  "invoice_date": "2026-06-03",
+  "invoice_date_raw": "3rd June 2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Pillow Cover Set",
+      "hsn_code": "6304",
+      "quantity": 40,
+      "unit": null,
+      "rate": 260.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 10400.0
+    },
+    {
+      "description": "Terry Towel 500 GSM",
+      "hsn_code": "6302",
+      "quantity": 24,
+      "unit": null,
+      "rate": 345.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 8280.0
+    }
+  ],
+  "taxes": {
+    "cgst": 467.0,
+    "sgst": 467.0,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 934.0
+  },
+  "subtotal": 18880.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 19614.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "subtotal_vs_lines",
+      "grand_total_reconciliation"
+    ],
+    "error_description": "Deliberate error: subtotal off by 200"
+  }
+}

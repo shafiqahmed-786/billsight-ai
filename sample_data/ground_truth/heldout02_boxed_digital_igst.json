@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "heldout02_boxed_digital_igst.pdf",
+    "source_kind": "digital_pdf",
+    "template": "boxed",
+    "split": "heldout",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Deccan Office Supplies",
+    "gstin": "36BRKPD5512L1ZP",
+    "address": "Plot 9, Ashok Nagar Main Road, Hyderabad, Telangana - 500020"
+  },
+  "buyer": {
+    "name": "Kaveri Hospitality LLP",
+    "gstin": "29AAKFK3348J1ZW",
+    "address": "21, Residency Road, Bengaluru, Karnataka - 560025"
+  },
+  "invoice_number": "DOS/2026/0457",
+  "invoice_date": "2026-12-03",
+  "invoice_date_raw": "03-12-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Office Chair Mesh Back",
+      "hsn_code": "9401",
+      "quantity": 3,
+      "unit": null,
+      "rate": 4850.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 14550.0
+    },
+    {
+      "description": "Stapler Heavy Duty",
+      "hsn_code": "8472",
+      "quantity": 5,
+      "unit": null,
+      "rate": 615.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 3075.0
+    },
+    {
+      "description": "A4 Copier Paper 75 GSM",
+      "hsn_code": "4802",
+      "quantity": 40,
+      "unit": null,
+      "rate": 289.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 11560.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5199.3,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 29185.0,
+  "discount": 300.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 34084.3,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

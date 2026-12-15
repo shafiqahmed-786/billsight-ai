@@ -1,0 +1,30 @@
+document,source_kind,field,expected,predicted,ocr_confidence
+heldout01_boxed_digital.pdf,digital_pdf,invoice_number,KST/26/2207,,
+heldout01_boxed_digital.pdf,digital_pdf,line_1.description,Black Pepper Malabar Garbled,1 Black Pepper Malabar Garbled,
+heldout01_boxed_digital.pdf,digital_pdf,line_2.description,Kokum Dried,2 Kokum Dried,
+heldout01_boxed_digital.pdf,digital_pdf,line_3.description,Cloves Whole,3 Cloves Whole,
+heldout01_boxed_digital.pdf,digital_pdf,line_4.description,Turmeric Powder,4 Turmeric Powder,
+heldout02_boxed_digital_igst.pdf,digital_pdf,invoice_number,DOS/2026/0457,,
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_1.description,Office Chair Mesh Back,1 Office Chair Mesh Back,
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_2.description,Stapler Heavy Duty,2 Stapler Heavy Duty,
+heldout02_boxed_digital_igst.pdf,digital_pdf,line_3.description,A4 Copier Paper 75 GSM,3 A4 Copier Paper 75 GSM,
+heldout03_boxed_photo.jpg,photo,seller_name,Malabar Coir Products,MALABAR,87.9
+heldout03_boxed_photo.jpg,photo,invoice_number,MCP/0912,,87.9
+heldout03_boxed_photo.jpg,photo,line_1,Coir Door Mat 60x90 cm,,87.9
+heldout03_boxed_photo.jpg,photo,line_2,Coir Rope 10 mm (50 m),,87.9
+heldout03_boxed_photo.jpg,photo,line_item_count,2,0,87.9
+heldout04_boxed_photo_wrong_total.png,photo,seller_name,Nilgiri Textile Mills LLP,ILGIRI,85.6
+heldout04_boxed_photo_wrong_total.png,photo,invoice_number,NTM/TN/518,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,subtotal,33985.0,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_1,Cotton Bedsheet Double,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_2,Terry Towel 500 GSM,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_3,Pillow Cover Set,,85.6
+heldout04_boxed_photo_wrong_total.png,photo,line_item_count,3,1,85.6
+img12_modern_photo_igst.jpg,photo,invoice_date,2026-01-12,,92.4
+img13_compact_photo_wrong_subtotal.png,photo,seller_gstin,33AAJFN2268K1Z2,,90.8
+img16_modern_photo_wrong_total_tax.jpg,photo,line_3.description,HDMI Cable 3 m,HDMI Cable 3m,87.0
+img18_ledger_photo_bad_buyer_checksum.jpg,photo,buyer_gstin,09AACCG3318N1ZX,09AACCG3318NIZX,92.4
+img18_ledger_photo_bad_buyer_checksum.jpg,photo,line_2.description,Hand Sanitizer 500 ml,Hand Sanitizer 500 mi,92.4
+inv08_classic_scanned_bad_seller_gstin.pdf,scanned_pdf,line_2.unit,Btl,Bt,91.1
+inv09_ledger_scanned_line_error.pdf,scanned_pdf,buyer_gstin,27AAHCV5590E1Z1,27AAHGV5590E1Z1,91.3
+inv09_ledger_scanned_line_error.pdf,scanned_pdf,line_3.hsn_code,7217,,91.3

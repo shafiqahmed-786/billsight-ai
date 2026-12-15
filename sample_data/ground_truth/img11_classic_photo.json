@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img11_classic_photo.jpg",
+    "source_kind": "photo",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Sahyadri Electricals Pvt Ltd",
+    "gstin": "29AAKCS4821M1ZS",
+    "address": "No. 14, 2nd Cross, Peenya Industrial Area, Bengaluru, Karnataka - 560058"
+  },
+  "buyer": {
+    "name": "Hampi Interiors",
+    "gstin": "29DMRPH6120A1Z6",
+    "address": "88, 4th Main, Jayanagar, Bengaluru, Karnataka - 560041"
+  },
+  "invoice_number": "SE/2026-27/0310",
+  "invoice_date": "2026-05-22",
+  "invoice_date_raw": "22/05/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Ceiling Fan 1200 mm",
+      "hsn_code": "8414",
+      "quantity": 6,
+      "unit": "Nos",
+      "rate": 2390.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 14340.0
+    },
+    {
+      "description": "Modular Switch 6A",
+      "hsn_code": "8536",
+      "quantity": 40,
+      "unit": "Nos",
+      "rate": 48.5,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 1940.0
+    },
+    {
+      "description": "LED Panel Light 18W",
+      "hsn_code": "9405",
+      "quantity": 10,
+      "unit": "Nos",
+      "rate": 420.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 4200.0
+    }
+  ],
+  "taxes": {
+    "cgst": 1843.2,
+    "sgst": 1843.2,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 20480.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": -0.4,
+  "grand_total": 24166.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

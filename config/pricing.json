@@ -1,0 +1,33 @@
+{
+  "_readme": "Prices are USD per 1,000,000 tokens. They are configuration, not facts baked into code: edit this file or set LLM_PRICE_INPUT_PER_MTOK / LLM_PRICE_OUTPUT_PER_MTOK in .env. 'confidence' says how the number was obtained. Always re-check the source URL before relying on a figure.",
+  "checked_on": "2026-12-15",
+  "models": {
+    "gemini/gemini-2.5-flash-lite": {
+      "input_usd_per_mtok": 0.10, "output_usd_per_mtok": 0.40, "free_tier_available": true,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "confidence": "official page (fetched copy; page footer 'last updated 2026-06-02 UTC'); standard paid tier, text/image input",
+      "notes": "Free tier exists with rate limits; paid-tier price shown."
+    },
+    "gemini/gemini-2.5-flash": {
+      "input_usd_per_mtok": 0.30, "output_usd_per_mtok": 2.50, "free_tier_available": true,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "confidence": "official page (fetched copy; page footer 'last updated 2026-06-02 UTC'); standard paid tier",
+      "notes": "Output price includes thinking tokens."
+    },
+    "gemini/gemini-3.1-flash-lite": {
+      "input_usd_per_mtok": 0.25, "output_usd_per_mtok": 1.50, "free_tier_available": true,
+      "source_url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "confidence": "official page (fetched copy; page footer 'last updated 2026-06-02 UTC'); standard paid tier",
+      "notes": "Preview/stable status may have changed; verify."
+    },
+    "groq/openai/gpt-oss-20b": {
+      "input_usd_per_mtok": 0.17, "output_usd_per_mtok": 0.36, "free_tier_available": true,
+      "source_url": "https://groq.com/pricing",
+      "confidence": "Groq official pricing listing checked on 2026-12-15 ($0.17/M input, $0.36/M output; standard tier)",
+      "notes": "Groq has a rate-limited free tier; paid list price shown."
+    }
+  },
+  "local_providers": {
+    "ollama": {"note": "Local inference: no per-token API charge. Electricity / hardware cost not included."}
+  }
+}

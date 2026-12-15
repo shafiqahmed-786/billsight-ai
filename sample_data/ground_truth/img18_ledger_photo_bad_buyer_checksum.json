@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img18_ledger_photo_bad_buyer_checksum.jpg",
+    "source_kind": "photo",
+    "template": "ledger",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Gangotri Pharma Distributors",
+    "gstin": "05AAHFG8841Q1ZR",
+    "address": "12 Rajpur Road, Dehradun, Uttarakhand - 248001"
+  },
+  "buyer": {
+    "name": "Ganga Logistics Pvt Ltd",
+    "gstin": "09AACCG3318N1ZX",
+    "address": "B-12, Transport Nagar, Lucknow, Uttar Pradesh - 226012"
+  },
+  "invoice_number": "GPD/2026/141",
+  "invoice_date": "2026-03-14",
+  "invoice_date_raw": "2026-03-14",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "ORS Sachet 21 g",
+      "hsn_code": "3004",
+      "quantity": 300,
+      "unit": "Pkt",
+      "rate": 22.5,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6750.0
+    },
+    {
+      "description": "Hand Sanitizer 500 ml",
+      "hsn_code": "3808",
+      "quantity": 36,
+      "unit": "Btl",
+      "rate": 145.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 5220.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 598.5,
+    "cess": 0.0,
+    "total_tax": 598.5
+  },
+  "subtotal": 11970.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 12568.5,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "invalid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

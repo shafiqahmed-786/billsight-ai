@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv07_compact_digital_b2c.pdf",
+    "source_kind": "digital_pdf",
+    "template": "compact",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Malabar Coir Products",
+    "gstin": "32AAPFM4410D1ZQ",
+    "address": "Coir Board Road, Kalavoor, Alappuzha, Kerala - 688522"
+  },
+  "buyer": {
+    "name": "Meera Iyer",
+    "gstin": null,
+    "address": "Flat 2A, Sea View Apartments, Kochi, Kerala - 682011"
+  },
+  "invoice_number": "26-27/KL/0045",
+  "invoice_date": "2026-11-11",
+  "invoice_date_raw": "11.11.2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Coir Door Mat 60x90 cm",
+      "hsn_code": "5702",
+      "quantity": 4,
+      "unit": null,
+      "rate": 425.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 1700.0
+    },
+    {
+      "description": "Coir Rope 10 mm (50 m)",
+      "hsn_code": "5607",
+      "quantity": 2,
+      "unit": null,
+      "rate": 690.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 1380.0
+    },
+    {
+      "description": "Rubberised Coir Mattress",
+      "hsn_code": "9404",
+      "quantity": 1,
+      "unit": null,
+      "rate": 7800.0,
+      "taxable_amount": null,
+      "tax_rate": 18,
+      "amount": 7800.0
+    }
+  ],
+  "taxes": {
+    "cgst": 779.0,
+    "sgst": 779.0,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 1558.0
+  },
+  "subtotal": 10880.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 12438.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "missing",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

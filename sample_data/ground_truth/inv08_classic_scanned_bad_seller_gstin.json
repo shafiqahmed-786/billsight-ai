@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv08_classic_scanned_bad_seller_gstin.pdf",
+    "source_kind": "scanned_pdf",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Gangotri Pharma Distributors",
+    "gstin": "40AAHFG8841Q1ZX",
+    "address": "12 Rajpur Road, Dehradun, Uttarakhand - 248001"
+  },
+  "buyer": {
+    "name": "Ganga Logistics Pvt Ltd",
+    "gstin": "09AACCG3318N1ZE",
+    "address": "B-12, Transport Nagar, Lucknow, Uttar Pradesh - 226012"
+  },
+  "invoice_number": "GPD/2026/118",
+  "invoice_date": "2026-04-17",
+  "invoice_date_raw": "17/04/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Paracetamol 500 mg (Strip of 10)",
+      "hsn_code": "3004",
+      "quantity": 400,
+      "unit": "Strip",
+      "rate": 18.75,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 7500.0
+    },
+    {
+      "description": "Hand Sanitizer 500 ml",
+      "hsn_code": "3808",
+      "quantity": 48,
+      "unit": "Btl",
+      "rate": 145.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6960.0
+    },
+    {
+      "description": "Surgical Gloves (Box of 100)",
+      "hsn_code": "4015",
+      "quantity": 20,
+      "unit": "Box",
+      "rate": 410.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 8200.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1133.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 22660.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 23793.0,
+  "expected_validation": {
+    "seller_gstin_status": "invalid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

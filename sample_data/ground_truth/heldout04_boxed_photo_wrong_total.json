@@ -1,0 +1,79 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "heldout04_boxed_photo_wrong_total.png",
+    "source_kind": "photo",
+    "template": "boxed",
+    "split": "heldout",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Nilgiri Textile Mills LLP",
+    "gstin": "33AAJFN2268K1Z2",
+    "address": "SF No. 212, Avinashi Road, Coimbatore, Tamil Nadu - 641014"
+  },
+  "buyer": {
+    "name": "Arunodaya Schools Trust",
+    "gstin": "33AABTA6612F1Z9",
+    "address": "45, Gandhipuram 3rd Street, Coimbatore, Tamil Nadu - 641012"
+  },
+  "invoice_number": "NTM/TN/518",
+  "invoice_date": "2026-10-11",
+  "invoice_date_raw": "11-10-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cotton Bedsheet Double",
+      "hsn_code": "6304",
+      "quantity": 25,
+      "unit": null,
+      "rate": 799.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 19975.0
+    },
+    {
+      "description": "Terry Towel 500 GSM",
+      "hsn_code": "6302",
+      "quantity": 18,
+      "unit": null,
+      "rate": 345.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6210.0
+    },
+    {
+      "description": "Pillow Cover Set",
+      "hsn_code": "6304",
+      "quantity": 30,
+      "unit": null,
+      "rate": 260.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 7800.0
+    }
+  ],
+  "taxes": {
+    "cgst": 849.63,
+    "sgst": 849.63,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 33985.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 35759.26,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "grand_total_reconciliation"
+    ],
+    "error_description": "Deliberate error: grand_total off by 75"
+  }
+}

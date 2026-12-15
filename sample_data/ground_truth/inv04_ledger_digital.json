@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv04_ledger_digital.pdf",
+    "source_kind": "digital_pdf",
+    "template": "ledger",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Brahmaputra Tea Company",
+    "gstin": "18AAGFB1179C1ZQ",
+    "address": "Tea Auction Centre Road, Dispur, Guwahati, Assam - 781006"
+  },
+  "buyer": {
+    "name": "Narmada Foods Pvt Ltd",
+    "gstin": "23AAJCN7782P1ZM",
+    "address": "Plot 17, Sector F, Sanwer Road, Indore, Madhya Pradesh - 452015"
+  },
+  "invoice_number": "BTC/25-26/7781",
+  "invoice_date": "2026-01-19",
+  "invoice_date_raw": "2026-01-19",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Assam CTC Tea 1 kg",
+      "hsn_code": "0902",
+      "quantity": 120,
+      "unit": "Kg",
+      "rate": 310.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 37200.0
+    },
+    {
+      "description": "Packaged Iced Tea 24 x 250 ml",
+      "hsn_code": "2202",
+      "quantity": 40,
+      "unit": "Case",
+      "rate": 480.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 19200.0
+    },
+    {
+      "description": "Green Tea Bags (100)",
+      "hsn_code": "0902",
+      "quantity": 24,
+      "unit": "Box",
+      "rate": 265.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6360.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 11296.8,
+    "cess": 7531.2,
+    "total_tax": 18828.0
+  },
+  "subtotal": 62760.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 81588.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

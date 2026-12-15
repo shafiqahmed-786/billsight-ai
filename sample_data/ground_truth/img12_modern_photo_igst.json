@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img12_modern_photo_igst.jpg",
+    "source_kind": "photo",
+    "template": "modern",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Konkan Spice Traders",
+    "gstin": "27AAQFK7310B1ZH",
+    "address": "Shop 7, Market Yard, Gokhale Road, Ratnagiri, Maharashtra - 415612"
+  },
+  "buyer": {
+    "name": "Arunodaya Schools Trust",
+    "gstin": "33AABTA6612F1Z9",
+    "address": "45, Gandhipuram 3rd Street, Coimbatore, Tamil Nadu - 641012"
+  },
+  "invoice_number": "KST-1188",
+  "invoice_date": "2026-01-12",
+  "invoice_date_raw": "12-Jan-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Kokum Dried",
+      "hsn_code": "0813",
+      "quantity": 25,
+      "unit": "Kg",
+      "rate": 320.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 8000.0
+    },
+    {
+      "description": "Green Cardamom 8 mm",
+      "hsn_code": "0908",
+      "quantity": 2,
+      "unit": "Kg",
+      "rate": 2450.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 4900.0
+    },
+    {
+      "description": "Turmeric Powder",
+      "hsn_code": "0910",
+      "quantity": 18,
+      "unit": "Kg",
+      "rate": 185.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 3330.0
+    }
+  ],
+  "taxes": {
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 799.0,
+    "cess": 0.0,
+    "total_tax": 799.0
+  },
+  "subtotal": 16230.0,
+  "discount": 250.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 16779.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

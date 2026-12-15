@@ -1,0 +1,80 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "img16_modern_photo_wrong_total_tax.jpg",
+    "source_kind": "photo",
+    "template": "modern",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Indraprastha Cloud Services Pvt Ltd",
+    "gstin": "07AAFCI9035H1ZG",
+    "address": "Unit 402, Okhla Industrial Estate Phase III, New Delhi, Delhi - 110020"
+  },
+  "buyer": {
+    "name": "Yamuna Software Labs Pvt Ltd",
+    "gstin": "07AAECY6604B1ZK",
+    "address": "3rd Floor, Nehru Place, New Delhi, Delhi - 110019"
+  },
+  "invoice_number": "ICS-2026-0533",
+  "invoice_date": "2026-11-19",
+  "invoice_date_raw": "19-Nov-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cloud Hosting Standard Plan (Monthly)",
+      "hsn_code": "998315",
+      "quantity": 2,
+      "unit": "Month",
+      "rate": 12500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 25000.0
+    },
+    {
+      "description": "SSL Certificate (1 Year)",
+      "hsn_code": "998315",
+      "quantity": 4,
+      "unit": "Nos",
+      "rate": 3200.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 12800.0
+    },
+    {
+      "description": "HDMI Cable 3 m",
+      "hsn_code": "8544",
+      "quantity": 6,
+      "unit": "Nos",
+      "rate": 390.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 2340.0
+    }
+  ],
+  "taxes": {
+    "cgst": 3612.6,
+    "sgst": 3612.6,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 7270.2
+  },
+  "subtotal": 40140.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 47365.2,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": false,
+    "expected_failed_checks": [
+      "total_tax_vs_components",
+      "grand_total_reconciliation"
+    ],
+    "error_description": "Deliberate error: total_tax off by 45"
+  }
+}

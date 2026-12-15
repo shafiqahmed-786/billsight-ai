@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv03_compact_digital.pdf",
+    "source_kind": "digital_pdf",
+    "template": "compact",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Nilgiri Textile Mills LLP",
+    "gstin": "33AAJFN2268K1Z2",
+    "address": "SF No. 212, Avinashi Road, Coimbatore, Tamil Nadu - 641014"
+  },
+  "buyer": {
+    "name": "Arunodaya Schools Trust",
+    "gstin": "33AABTA6612F1Z9",
+    "address": "45, Gandhipuram 3rd Street, Coimbatore, Tamil Nadu - 641012"
+  },
+  "invoice_number": "NTM/TN/311",
+  "invoice_date": "2026-07-21",
+  "invoice_date_raw": "21st July 2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cotton Bedsheet Double",
+      "hsn_code": "6304",
+      "quantity": 30,
+      "unit": null,
+      "rate": 799.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 23970.0
+    },
+    {
+      "description": "Terry Towel 500 GSM",
+      "hsn_code": "6302",
+      "quantity": 60,
+      "unit": null,
+      "rate": 345.0,
+      "taxable_amount": null,
+      "tax_rate": 5,
+      "amount": 20700.0
+    },
+    {
+      "description": "Polyester Curtain 7 ft",
+      "hsn_code": "6303",
+      "quantity": 8,
+      "unit": null,
+      "rate": 1240.0,
+      "taxable_amount": null,
+      "tax_rate": 18,
+      "amount": 9920.0
+    }
+  ],
+  "taxes": {
+    "cgst": 2009.55,
+    "sgst": 2009.55,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 4019.1
+  },
+  "subtotal": 54590.0,
+  "discount": 0.0,
+  "other_charges": 250.0,
+  "round_off": -0.1,
+  "grand_total": 58859.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

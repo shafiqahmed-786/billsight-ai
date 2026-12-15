@@ -1,0 +1,2 @@
+-r requirements.txt
+pytest>=8.0                # optional: the suite also runs with plain `python scripts/run_tests.py`

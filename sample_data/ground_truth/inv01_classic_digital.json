@@ -1,0 +1,77 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv01_classic_digital.pdf",
+    "source_kind": "digital_pdf",
+    "template": "classic",
+    "split": "development",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Sahyadri Electricals Pvt Ltd",
+    "gstin": "29AAKCS4821M1ZS",
+    "address": "No. 14, 2nd Cross, Peenya Industrial Area, Bengaluru, Karnataka - 560058"
+  },
+  "buyer": {
+    "name": "Kaveri Hospitality LLP",
+    "gstin": "29AAKFK3348J1ZW",
+    "address": "21, Residency Road, Bengaluru, Karnataka - 560025"
+  },
+  "invoice_number": "SE/2026-27/0142",
+  "invoice_date": "2026-08-14",
+  "invoice_date_raw": "14/08/2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "LED Panel Light 18W",
+      "hsn_code": "9405",
+      "quantity": 25,
+      "unit": "Nos",
+      "rate": 420.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 10500.0
+    },
+    {
+      "description": "Copper Wire 1.5 sq mm (90 m)",
+      "hsn_code": "8544",
+      "quantity": 4,
+      "unit": "Roll",
+      "rate": 1850.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 7400.0
+    },
+    {
+      "description": "MCB 32A Double Pole",
+      "hsn_code": "8536",
+      "quantity": 12,
+      "unit": "Nos",
+      "rate": 365.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 4380.0
+    }
+  ],
+  "taxes": {
+    "cgst": 2005.2,
+    "sgst": 2005.2,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 22280.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": -0.4,
+  "grand_total": 26290.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

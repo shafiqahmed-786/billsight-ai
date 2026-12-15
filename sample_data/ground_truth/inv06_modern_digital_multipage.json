@@ -1,0 +1,247 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "inv06_modern_digital_multipage.pdf",
+    "source_kind": "digital_pdf",
+    "template": "modern",
+    "split": "development",
+    "pages": 2,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Indraprastha Cloud Services Pvt Ltd",
+    "gstin": "07AAFCI9035H1ZG",
+    "address": "Unit 402, Okhla Industrial Estate Phase III, New Delhi, Delhi - 110020"
+  },
+  "buyer": {
+    "name": "Yamuna Software Labs Pvt Ltd",
+    "gstin": "07AAECY6604B1ZK",
+    "address": "3rd Floor, Nehru Place, New Delhi, Delhi - 110019"
+  },
+  "invoice_number": "ICS-2026-0451",
+  "invoice_date": "2026-09-30",
+  "invoice_date_raw": "30-Sep-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cloud Hosting Standard Plan (Monthly)",
+      "hsn_code": "998315",
+      "quantity": 3,
+      "unit": "Month",
+      "rate": 12500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 37500.0
+    },
+    {
+      "description": "Annual Software Support",
+      "hsn_code": "998314",
+      "quantity": 1,
+      "unit": "Yr",
+      "rate": 45000.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 45000.0
+    },
+    {
+      "description": "Laptop 14 inch i5 16GB",
+      "hsn_code": "8471",
+      "quantity": 4,
+      "unit": "Nos",
+      "rate": 58900.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 235600.0
+    },
+    {
+      "description": "Wireless Mouse",
+      "hsn_code": "8471",
+      "quantity": 10,
+      "unit": "Nos",
+      "rate": 699.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6990.0
+    },
+    {
+      "description": "USB-C Docking Station",
+      "hsn_code": "8473",
+      "quantity": 4,
+      "unit": "Nos",
+      "rate": 8450.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 33800.0
+    },
+    {
+      "description": "Network Switch 24 Port",
+      "hsn_code": "8517",
+      "quantity": 2,
+      "unit": "Nos",
+      "rate": 15600.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 31200.0
+    },
+    {
+      "description": "Cat6 Patch Cord 2 m",
+      "hsn_code": "8544",
+      "quantity": 25,
+      "unit": "Nos",
+      "rate": 145.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 3625.0
+    },
+    {
+      "description": "SSL Certificate (1 Year)",
+      "hsn_code": "998315",
+      "quantity": 2,
+      "unit": "Nos",
+      "rate": 3200.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 6400.0
+    },
+    {
+      "description": "Monitor 24 inch IPS",
+      "hsn_code": "8528",
+      "quantity": 6,
+      "unit": "Nos",
+      "rate": 11200.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 67200.0
+    },
+    {
+      "description": "USB Keyboard",
+      "hsn_code": "8471",
+      "quantity": 10,
+      "unit": "Nos",
+      "rate": 849.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 8490.0
+    },
+    {
+      "description": "UPS 1 kVA Line Interactive",
+      "hsn_code": "8504",
+      "quantity": 3,
+      "unit": "Nos",
+      "rate": 6350.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 19050.0
+    },
+    {
+      "description": "HDMI Cable 3 m",
+      "hsn_code": "8544",
+      "quantity": 12,
+      "unit": "Nos",
+      "rate": 390.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 4680.0
+    },
+    {
+      "description": "Webcam 1080p",
+      "hsn_code": "8525",
+      "quantity": 5,
+      "unit": "Nos",
+      "rate": 2750.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 13750.0
+    },
+    {
+      "description": "Laptop Backpack",
+      "hsn_code": "4202",
+      "quantity": 8,
+      "unit": "Nos",
+      "rate": 1490.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 11920.0
+    },
+    {
+      "description": "Firewall Licence (Annual)",
+      "hsn_code": "998315",
+      "quantity": 1,
+      "unit": "Nos",
+      "rate": 28500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 28500.0
+    },
+    {
+      "description": "Managed Backup Service 1 TB",
+      "hsn_code": "998315",
+      "quantity": 3,
+      "unit": "Month",
+      "rate": 4200.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 12600.0
+    },
+    {
+      "description": "Printer Toner Cartridge",
+      "hsn_code": "8443",
+      "quantity": 6,
+      "unit": "Nos",
+      "rate": 3150.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 18900.0
+    },
+    {
+      "description": "Email Seat Business (Annual)",
+      "hsn_code": "998315",
+      "quantity": 15,
+      "unit": "Nos",
+      "rate": 2100.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 31500.0
+    },
+    {
+      "description": "Rack Installation Service",
+      "hsn_code": "998713",
+      "quantity": 1,
+      "unit": "Job",
+      "rate": 9500.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 9500.0
+    },
+    {
+      "description": "Wi-Fi Access Point",
+      "hsn_code": "8517",
+      "quantity": 5,
+      "unit": "Nos",
+      "rate": 7400.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 37000.0
+    }
+  ],
+  "taxes": {
+    "cgst": 59688.45,
+    "sgst": 59688.45,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": 119376.9
+  },
+  "subtotal": 663205.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.0,
+  "grand_total": 782581.9,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "_meta": {
+    "synthetic": true,
+    "file": "heldout01_boxed_digital.pdf",
+    "source_kind": "digital_pdf",
+    "template": "boxed",
+    "split": "heldout",
+    "pages": 1,
+    "notes": "Values are exactly as printed on the document, including deliberate errors."
+  },
+  "document_type": "invoice",
+  "seller": {
+    "name": "Konkan Spice Traders",
+    "gstin": "27AAQFK7310B1ZH",
+    "address": "Shop 7, Market Yard, Gokhale Road, Ratnagiri, Maharashtra - 415612"
+  },
+  "buyer": {
+    "name": "Vrindavan Retail Pvt Ltd",
+    "gstin": "27AAHCV5590E1Z1",
+    "address": "Office 3B, Laxmi Industrial Estate, Andheri West, Mumbai, Maharashtra - 400053"
+  },
+  "invoice_number": "KST/26/2207",
+  "invoice_date": "2026-08-18",
+  "invoice_date_raw": "18-08-2026",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Black Pepper Malabar Garbled",
+      "hsn_code": "0904",
+      "quantity": 22,
+      "unit": null,
+      "rate": 640.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 14080.0
+    },
+    {
+      "description": "Kokum Dried",
+      "hsn_code": "0813",
+      "quantity": 12,
+      "unit": null,
+      "rate": 320.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 3840.0
+    },
+    {
+      "description": "Cloves Whole",
+      "hsn_code": "0907",
+      "quantity": 3.5,
+      "unit": null,
+      "rate": 1120.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 3920.0
+    },
+    {
+      "description": "Turmeric Powder",
+      "hsn_code": "0910",
+      "quantity": 30,
+      "unit": null,
+      "rate": 185.0,
+      "taxable_amount": null,
+      "tax_rate": null,
+      "amount": 5550.0
+    }
+  ],
+  "taxes": {
+    "cgst": 684.75,
+    "sgst": 684.75,
+    "igst": 0.0,
+    "cess": 0.0,
+    "total_tax": null
+  },
+  "subtotal": 27390.0,
+  "discount": 0.0,
+  "other_charges": 0.0,
+  "round_off": 0.5,
+  "grand_total": 28760.0,
+  "expected_validation": {
+    "seller_gstin_status": "valid",
+    "buyer_gstin_status": "valid",
+    "arithmetic_consistent": true,
+    "expected_failed_checks": [],
+    "error_description": null
+  }
+}

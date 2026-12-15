@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BillSight AI: Indian invoice extractor</title>
+  <meta name="description" content="Turn invoices into structured, validated business data.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233a3fa8'/%3E%3Cpath d='M9 6h10l5 5v15H9z' fill='%23fff'/%3E%3Cpath d='M12.5 18.5l3 3 5-6' stroke='%233a3fa8' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M9 6h10l5 5v15H9z" fill="#fff"/><path d="M12.5 18.5l3 3 5-6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div>
+        <h1>BillSight AI</h1>
+        <p class="tagline">Turn invoices into structured, validated business data.</p>
+      </div>
+    </div>
+    <div class="engine" id="engineChips" aria-live="polite"></div>
+  </header>
+
+  <main class="workspace">
+    <!-- LEFT: the original document -->
+    <section class="panel doc-panel" aria-label="Original document">
+      <div class="panel-head"><h2>Document</h2><span class="muted" id="docMeta"></span></div>
+
+      <div id="intake">
+        <label class="dropzone" id="dropzone" for="fileInput">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V5m0 0l-4 4m4-4l4 4M5 19h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <strong>Drop an invoice here, or choose a file</strong>
+          <span>PDF, PNG, JPG or JPEG, up to <span id="limitMb">15</span> MB</span>
+          <input id="fileInput" type="file" accept=".pdf,.png,.jpg,.jpeg,application/pdf,image/png,image/jpeg">
+        </label>
+        <div class="field-row">
+          <label for="sampleSelect">Or try a synthetic sample</label>
+          <div class="inline">
+            <select id="sampleSelect"><option value="">Loading samples…</option></select>
+            <button class="btn" id="sampleBtn" type="button" disabled>Extract sample</button>
+          </div>
+        </div>
+        <div class="field-row">
+          <label for="modeSelect">Extraction engine</label>
+          <select id="modeSelect">
+            <option value="auto">Auto: LLM if configured, else rules fallback</option>
+            <option value="rules">Rules only (local, no LLM)</option>
+            <option value="llm">LLM only (needs API key)</option>
+          </select>
+          <p class="hint" id="modeHint"></p>
+        </div>
+      </div>
+
+      <div id="viewer" hidden>
+        <div class="viewer-bar">
+          <div class="inline">
+            <button class="icon-btn" id="prevPage" type="button" aria-label="Previous page">‹</button>
+            <span id="pageLabel" class="tabular">Page 1 / 1</span>
+            <button class="icon-btn" id="nextPage" type="button" aria-label="Next page">›</button>
+          </div>
+          <div class="inline">
+            <button class="icon-btn" id="zoomOut" type="button" aria-label="Zoom out">−</button>
+            <span id="zoomLabel" class="tabular">100%</span>
+            <button class="icon-btn" id="zoomIn" type="button" aria-label="Zoom in">+</button>
+          </div>
+        </div>
+        <div class="page-scroll"><img id="pageImg" alt="Uploaded invoice page"></div>
+      </div>
+    </section>
+
+    <!-- RIGHT: extracted data -->
+    <section class="panel data-panel" aria-label="Extracted data" aria-live="polite">
+      <div id="empty" class="empty">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 5h18l8 8v30H12z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M18 24h14M18 30h14M18 36h8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <h2>No document yet</h2>
+        <p>Upload an Indian GST invoice or bill, or pick a sample. Extracted fields appear here next to the document, with every GSTIN and arithmetic check explained.</p>
+      </div>
+
+      <div id="loading" class="empty" hidden>
+        <div class="spinner" aria-hidden="true"></div>
+        <h2 id="loadingTitle">Reading document…</h2>
+        <p id="loadingStep">Validating file format and reading text…</p>
+      </div>
+
+      <div id="errorBox" class="error-box" role="alert" hidden>
+        <strong id="errorTitle">Could not process this file</strong>
+        <p id="errorText"></p>
+        <button class="btn" id="errorReset" type="button">Try another file</button>
+      </div>
+
+      <div id="result" hidden>
+        <div class="verdict" id="verdict"></div>
+        <div class="toolbar">
+          <div class="tabs" role="tablist" id="tabs"></div>
+          <div class="inline">
+            <button class="btn" id="exportJson" type="button">JSON</button>
+            <button class="btn" id="exportCsv" type="button">CSV</button>
+            <button class="btn" id="exportXlsx" type="button">Excel</button>
+            <button class="btn ghost" id="resetBtn" type="button">New document</button>
+          </div>
+        </div>
+        <div id="tabBody" class="tab-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>GSTIN checks verify format and checksum only, not registration. Always review flagged values.</span>
+    <span>Uploads are processed in memory and not stored.</span>
+  </footer>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
