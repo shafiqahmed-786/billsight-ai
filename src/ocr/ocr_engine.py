@@ -34,14 +34,26 @@ _WINDOWS_TESSERACT_CANDIDATES = (
     Path(r"C:\Program Files\Tesseract-OCR\tesseract.exe"),
     Path(r"C:\Program Files (x86)\Tesseract-OCR\tesseract.exe"),
 )
+_POSIX_TESSERACT_CANDIDATES = (
+    Path("/usr/bin/tesseract"),
+    Path("/usr/local/bin/tesseract"),
+)
+
+
+def _is_windows_only_path(cmd: str) -> bool:
+    return (len(cmd) >= 2 and cmd[1] == ":") or "\\" in cmd or cmd.lower().endswith(".exe")
 
 
 def _resolve_tesseract_cmd(settings: Settings) -> str | None:
-    """Resolve the Tesseract executable path from settings, PATH, or standard Windows install locations."""
-    if settings.tesseract_cmd:
-        if Path(settings.tesseract_cmd).is_file():
-            return settings.tesseract_cmd
-        return shutil.which(settings.tesseract_cmd)
+    """Resolve the Tesseract executable path from settings, PATH, or standard OS install locations."""
+    cmd = (settings.tesseract_cmd or "").strip()
+    if cmd:
+        if os.name != "nt" and _is_windows_only_path(cmd):
+            logger.warning("Ignoring Windows-specific TESSERACT_CMD on POSIX host; auto-detecting tesseract.")
+        else:
+            if Path(cmd).is_file():
+                return cmd
+            return shutil.which(cmd)
     found = shutil.which("tesseract")
     if found:
         return found
@@ -51,6 +63,10 @@ def _resolve_tesseract_cmd(settings: Settings) -> str | None:
         if local_app:
             candidates.append(Path(local_app) / "Programs" / "Tesseract-OCR" / "tesseract.exe")
         for candidate in candidates:
+            if candidate.is_file():
+                return str(candidate)
+    else:
+        for candidate in _POSIX_TESSERACT_CANDIDATES:
             if candidate.is_file():
                 return str(candidate)
     return None
@@ -77,11 +93,19 @@ def _version(cmd: str) -> str:
 def ocr_status(settings: Settings) -> dict:
     """Used by the health endpoint and by the pipeline before OCR is attempted."""
     try:
-        _pytesseract(settings)
+        pytesseract = _pytesseract(settings)
         binary = _resolve_tesseract_cmd(settings)
         if not binary:
             return {"available": False, "message": INSTALL_HELP}
-        return {"available": True, "version": _version(binary), "message": "ready"}
+        version = _version(binary)
+        langs = pytesseract.get_languages(config="")
+        needed_langs = [part.strip() for part in settings.ocr_language.split("+") if part.strip()]
+        if langs and any(lang not in langs for lang in needed_langs):
+            return {
+                "available": False,
+                "message": f"Tesseract language data missing for '{settings.ocr_language}' (installed: {', '.join(langs)}).",
+            }
+        return {"available": True, "version": version, "binary": binary, "message": "ready"}
     except OCRUnavailableError as exc:
         return {"available": False, "message": exc.message}
     except Exception:

@@ -212,6 +212,15 @@ class TestOCR(unittest.TestCase):
         with self.assertRaises(OCRUnavailableError):
             read_document(blank_pdf_bytes(), "scan.pdf", s)
 
+    def test_windows_tesseract_cmd_is_ignored_on_posix_and_falls_back(self):
+        from unittest import mock
+        from src.ocr import ocr_engine
+
+        s = Settings(tesseract_cmd=r"C:\Program Files\Tesseract-OCR\tesseract.exe")
+        with mock.patch.object(ocr_engine.os, "name", "posix"), \
+             mock.patch.object(ocr_engine.shutil, "which", return_value="/usr/bin/tesseract"):
+            self.assertEqual(ocr_engine._resolve_tesseract_cmd(s), "/usr/bin/tesseract")
+
     @unittest.skipUnless(OCR_OK, "Tesseract not installed")
     def test_photo_is_read_by_ocr(self):
         read = read_document((SAMPLES / "img11_classic_photo.jpg").read_bytes(), "p.jpg", Settings(), with_previews=False)

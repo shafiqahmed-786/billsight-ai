@@ -14,7 +14,11 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     libglib2.0-0 \
     libgl1 \
     libgomp1 \
-    && rm -rf /var/lib/apt/lists/*
+    libstdc++6 \
+    && rm -rf /var/lib/apt/lists/* \
+    && command -v tesseract \
+    && tesseract --version \
+    && tesseract --list-langs
 
 WORKDIR /app
 
@@ -27,6 +31,8 @@ COPY src ./src
 COPY sample_data ./sample_data
 COPY templates ./templates
 COPY static ./static
+
+RUN python -c "from src.config import load_settings; from src.ocr.ocr_engine import ocr_status, _resolve_tesseract_cmd; s = load_settings(); cmd = _resolve_tesseract_cmd(s); st = ocr_status(s); print('BUILD_OCR_CHECK:', cmd, st); assert cmd == '/usr/bin/tesseract' and st['available'], st"
 
 RUN useradd --create-home --shell /bin/sh appuser && chown -R appuser:appuser /app
 USER appuser
