@@ -1,5 +1,6 @@
 # Runtime
 Flask>=3.0
+gunicorn>=22.0
 pdfplumber>=0.11
 pypdfium2>=4.30
 pytesseract>=0.3.10        # needs the Tesseract OCR program installed separately (see README)
